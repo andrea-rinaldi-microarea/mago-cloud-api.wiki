@@ -30,7 +30,7 @@ The Subscription ID is shown in the MagoCloud interface: from the User drop-down
 The Logoff method requires to set the authentication token in the header just as any other API. Once called Logoff, the JWT token is invalidated, so make sure to not store it in a permanent way, or use the `IsValidToken` call to check if it is still usable.
 
 ## Authentication Header
-Each call to any MagoCloud API requires a valid authentication token in the http call header.  
+Each call to any MagoCloud API requires a valid authentication token in the header of the http call .  
 This is the required format:
 * __name__: `"Authorization"`
 * __value__: a JSON string with the following content:
