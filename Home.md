@@ -37,7 +37,6 @@ This is the required format:
 ```
 {
   "Type":"JWT",
-  "AppId":"<< free ID identifying your application >>",
   "SecurityValue":"<< your JWT token >>"
 }
 ```
